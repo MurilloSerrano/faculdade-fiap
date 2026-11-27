@@ -1,0 +1,41 @@
+ body {
+    background-color: rgb(134, 134, 134);
+ }
+
+ h1 {
+    color: rgb(0, 0, 0);
+ }
+
+ h3 {
+    color: rgb(0, 0, 0);
+ }
+
+ p {
+    color: rgb(0, 0, 0);
+    
+ }
+
+ .nomeVisitante {
+    color: aliceblue;
+    font-size: 40px;
+ }
+
+ .botao {
+    color: rgb(0, 0, 0);
+    height: 30px;
+    width: 200px;
+    background-color: aliceblue;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+ }
+
+ .botao:hover {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+ }
+
+ .link {
+    color: black;
+ }

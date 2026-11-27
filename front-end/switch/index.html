@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWITCH</title>
+</head>
+<body>
+    <h1>Aula Switch</h1>
+
+    <script>
+        var opcao = parseInt(prompt(`Digite uma opção de curso:
+        1 - Vermelho
+2 - Azul
+3 - Amarelo
+4 - Verde
+5 - Rosa
+6 - Preto
+
+        `))
+
+        var animalEscohido;
+
+        switch (opcao) {
+            case 1:
+                 corEscohida = "vermelho";
+                break;
+            case 2:
+                corEscohida = "azul";
+                break;
+            case 3:
+                 corEscohida = "amarelo";
+                break;
+            case 4:
+                 corEscohida = "verde";
+                break;
+            case 5:
+                 corEscohida = "rosa";
+                break;
+            case 6:
+                 corEscohida = "preto";
+                break;
+            default:
+                 corEscohida = ""
+        }
+
+        document.write("a sua cor favorita é: " + corEscohida)
+    </script>
+</body>
+</html>
